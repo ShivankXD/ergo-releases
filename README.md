@@ -38,7 +38,7 @@ is installed, and the portable copy does not update itself.
 
 Setup is not signed with a code-signing certificate yet, so Windows
 SmartScreen may warn about an unknown publisher. Each release page lists the
-SHA-256 of its files (and `SHA256SUMS.txt`); check a download in PowerShell
+SHA-256 of its files (and a `SHA256SUMS` file); check a download in PowerShell
 with `Get-FileHash .\Ergo-Setup-x64.exe -Algorithm SHA256` and compare.
 
 To remove Ergo: Settings > Apps > Installed apps > Ergo > Uninstall. It
