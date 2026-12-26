@@ -16,13 +16,16 @@ it to try Ergo out, not as your only browser.
 - Settings, light and dark looks, start page themes and wallpapers
 - PDF viewing, and marking up and filling in PDFs
 - Audio and video in pages, and pages shown full screen
+- Extensions (Manifest V3): from Ergo's own small store, or by their Chrome
+  Web Store link
+- Several windows at once on one profile
 
 ## What does not work yet
 
 - Many large sites still render wrongly or not at all.
 - All sites share one process in this version. Do not sign in to accounts
   that matter.
-- No extensions store and no sync.
+- Some extensions, and no sync.
 - Windows 10 and 11, 64-bit only.
 
 ## Install
