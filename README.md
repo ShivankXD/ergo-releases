@@ -52,10 +52,13 @@ asks whether to also remove your Ergo data (history, bookmarks, settings).
 Ergo updates itself, the way most browsers do: you install it once and do
 not run Setup again.
 
+**If you have 0.2.5 or older:** those versions cannot find updates (a fault,
+mended in 0.2.6). Run the newest Setup once; your data stays.
+
 - Shortly after it starts and then every six hours, an installed Ergo asks
-  this repository for the latest release's `update.json`. The request is the
-  same from every copy of Ergo: it carries no identifier and nothing about
-  you.
+  this repository for the latest release's `update.json`. The request names
+  the browser and its version, as every visit to a page does. It carries no
+  cookie and no identifier.
 - `update.json` is signed (ECDSA P-256), and Ergo checks the signature with
   a key built into it before it reads anything. It takes only a version
   newer than the one it runs, downloads the update from this repository's
@@ -72,7 +75,7 @@ automatically: Turn off". "Check now" is on the same page.
 
 Ergo sends no telemetry: no usage statistics, no crash reports, no
 identifiers. On its own, an installed Ergo with automatic updates on makes
-only two requests, both to this repository and the same from every copy:
+only two requests, both to this repository and with no identifier in them:
 
 - the update check above, and
 - a small signed note (`live.json`) that the start page may show, such as a
