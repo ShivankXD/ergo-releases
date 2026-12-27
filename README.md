@@ -78,16 +78,21 @@ automatically: Turn off". "Check now" is on the same page.
 ## Privacy
 
 Ergo sends no telemetry: no usage statistics, no crash reports, no
-identifiers. On its own, an installed Ergo with automatic updates on makes
-only two requests, both to this repository and with no identifier in them:
+identifiers. On its own, Ergo makes only three requests, with no cookie and no
+identifier in them. Two go to this repository, from an installed Ergo with
+automatic updates on:
 
 - the update check above, and
 - a small signed note (`live.json`) that the start page may show, such as a
   seasonal greeting. It is data only, checked with the same key as updates,
   and can be turned off in Settings.
 
+The third is the ad blocker's list, EasyList, from `easylist.to`, every few
+days while you browse (from 0.2.8 on). With the blocker turned off for all
+sites in Settings it is not fetched.
+
 Nothing else is fetched unless you open it. The portable copy, and an
-installed copy with updates turned off, make neither request.
+installed copy with updates turned off, do not make the first two.
 
 ## Licences of bundled software
 
