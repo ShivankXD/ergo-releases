@@ -55,6 +55,10 @@ not run Setup again.
 **If you have 0.2.5 or older:** those versions cannot find updates (a fault,
 mended in 0.2.6). Run the newest Setup once; your data stays.
 
+**If your Ergo no longer opens:** 0.2.4 to 0.2.6 closed at every start with an
+extension that has a button (mended in 0.2.7). Run the newest Setup once; your
+data stays.
+
 - Shortly after it starts and then every six hours, an installed Ergo asks
   this repository for the latest release's `update.json`. The request names
   the browser and its version, as every visit to a page does. It carries no
